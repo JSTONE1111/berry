@@ -10564,7 +10564,7 @@ const RAW_RUNTIME_STATE =
         "packageDependencies": [\
           ["@types/js-yaml", "npm:3.12.5"],\
           ["@yarnpkg/parsers", "workspace:packages/yarnpkg-parsers"],\
-          ["js-yaml", "npm:3.14.1"],\
+          ["js-yaml", "npm:3.14.2"],\
           ["pegjs", "npm:0.10.0"],\
           ["tslib", "npm:2.6.2"]\
         ],\
@@ -28569,6 +28569,15 @@ const RAW_RUNTIME_STATE =
           ["argparse", "npm:1.0.10"],\
           ["esprima", "npm:4.0.1"],\
           ["js-yaml", "npm:3.14.1"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:3.14.2", {\
+        "packageLocation": "./.yarn/cache/js-yaml-npm-3.14.2-debd9d20c3-172e0b6007.zip/node_modules/js-yaml/",\
+        "packageDependencies": [\
+          ["argparse", "npm:1.0.10"],\
+          ["esprima", "npm:4.0.1"],\
+          ["js-yaml", "npm:3.14.2"]\
         ],\
         "linkType": "HARD"\
       }],\
